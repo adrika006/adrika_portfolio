@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adrika Sarkar | Frontend Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Animated Background Glows -->
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <a href="#home" class="logo">Adrika<span>.dev</span></a>
+    <nav id="nav-links" class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="menu-btn" class="menu-btn" aria-label="Toggle Menu">☰</button>
+  </header>
+
+  <!-- Hero / Home Section -->
+  <section id="home" class="hero reveal">
+    <div class="hero-content">
+      <p class="badge">✨ Frontend Developer Intern @ ShadowFox</p>
+      <h1>Hi, I'm <span class="gradient-text">Adrika Sarkar</span></h1>
+      <h2 class="typing-line">I build <span id="typed-text"></span><span class="cursor">|</span></h2>
+      <p class="hero-desc">
+        Bacelor of Computer Application BCA specializing Artificial Intelligence undergraduate at EIILM Kolkata crafting responsive, user-friendly, and visually engaging web and mobile interfaces.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn primary-btn">Explore My Work</a>
+        <a href="#contact" class="btn secondary-btn">Get In Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section reveal">
+    <h2 class="section-title">About <span>Me</span></h2>
+    <div class="about-card glass-card">
+      <p>
+        I am a Third-year Bachelor of Computer Applications (BCA) student specializing in Artificial Intelligence at <strong>EIILM Kolkata</strong>. Alongside my academic focus on AI and software systems, I love turning ideas into clean, interactive user interfaces.
+      </p>
+      <p>
+        Currently working as a <strong>Frontend Developer Intern at ShadowFox</strong>, I build responsive, product-oriented web interfaces. Previously, I developed cross-platform UI applications with Flutter & Dart at <strong>Interncircle</strong> and  Through hands-on internships—including <strong>RT networks and Solutions</strong> as a Gen AI annotator bringing both technical precision and creative design thinking to every project.
+      </p>
+      <p>
+        Through hands-on internships—including <strong>RT networks and Solutions</strong> as a Gen AI annotator and  developing cross-platform UI applications with Flutter & Dart at <strong>Interncircle</strong>—I bring both technical precision and creative design thinking to every frontend project I build.
+      </p>
+      <div class="about-highlights">
+        <div class="highlight-box">
+          <h3>5+</h3>
+          <span>UI Apps Built</span>
+        </div>
+        <div class="highlight-box">
+          <h3>BCA (AI)</h3>
+          <span>EIILM Kolkata</span>
+        </div>
+        <div class="highlight-box">
+          <h3>100%</h3>
+          <span>Responsive Design</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills & Tools Section -->
+  <section id="skills" class="section reveal">
+    <h2 class="section-title">Skills & <span>Tools</span></h2>
+    <div class="skills-grid">
+      <div class="skill-card glass-card">
+        <h3>Languages</h3>
+        <div class="tags">
+          <span>C programming</span>
+          <span>Python</span>
+          <span>javascript</span>
+        </div>
+
+        <h3>Frontend & UI</h3>
+        <div class="tags">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript (ES6+)</span>
+          <span>Responsive Design</span>
+          <span>Flutter & Dart</span>
+        </div>
+      </div>
+      <div class="skill-card glass-card">
+        <h3>Backend & Data</h3>
+        <div class="tags">
+          <span>PHP</span>
+          <span>MySQL</span>
+          <span>Python</span>
+          <span>Scikit-Learn</span>
+        </div>
+      </div>
+      <div class="skill-card glass-card">
+        <h3>Tools & Platforms</h3>
+        <div class="tags">
+          <span>VS Code</span>
+          <span>Git & GitHub</span>
+          <span>DartPad</span>
+          <span>Laragon</span>
+          <span>Jupyter Notebook</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Slideshow Section -->
+  <section id="projects" class="section reveal">
+    <h2 class="section-title">Featured <span>Projects</span></h2>
+    <p class="section-subtitle">Swipe or use the arrows to browse my recent UI & development work</p>
+
+    <div class="carousel-wrapper glass-card">
+      <button id="prev-slide" class="slide-arrow left" aria-label="Previous Project">&#10094;</button>
+
+      <div class="carousel-track" id="carousel-track">
+        <!-- Slide 1 -->
+        <div class="project-slide active">
+          <div class="project-badge">Flutter & Dart UI</div>
+          <h3>Interactive Quiz Application</h3>
+          <p>
+            A multi-screen mobile quiz app featuring dynamic question state management, instant score tracking, custom aesthetic theme styling, and clean layout hierarchy.
+          </p>
+          <div class="project-tech">
+            <span>Dart</span><span>Flutter</span><span>UI/UX Design</span>
+          </div>
+          <a href="https://gist.github.com/" target="_blank" class="btn primary-btn small-btn">View Code on GitHub</a>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="project-slide">
+          <div class="project-badge">Utility App</div>
+          <h3>Smart Tip Calculator</h3>
+          <p>
+            A responsive bill-splitting and tip calculation interface built with real-time input validation, custom slider controls, and an intuitive modern color palette.
+          </p>
+          <div class="project-tech">
+            <span>Dart</span><span>Flutter</span><span>State Logic</span>
+          </div>
+          <a href="https://gist.github.com/" target="_blank" class="btn primary-btn small-btn">View Code on GitHub</a>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="project-slide">
+          <div class="project-badge">UI Component Design</div>
+          <h3>Developer Profile Card</h3>
+          <p>
+            A sleek digital identity card showcasing custom typography, structured flexbox/column alignment, interactive contact triggers, and cohesive visual branding.
+          </p>
+          <div class="project-tech">
+            <span>Flutter</span><span>Material UI</span><span>Responsive Layout</span>
+          </div>
+          <a href="https://gist.github.com/" target="_blank" class="btn primary-btn small-btn">View Code on GitHub</a>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="project-slide">
+          <div class="project-badge">Full-Stack Web</div>
+          <h3>Dynamic PHP & MySQL Web Portal</h3>
+          <p>
+            A database-connected web application built using HTML, CSS, PHP, and MySQL featuring structured form handling, CRUD operations, and responsive page layouts.
+          </p>
+          <div class="project-tech">
+            <span>HTML/CSS</span><span>PHP</span><span>MySQL</span>
+          </div>
+          <a href="https://github.com/" target="_blank" class="btn primary-btn small-btn">View Repository</a>
+        </div>
+      </div>
+
+      <button id="next-slide" class="slide-arrow right" aria-label="Next Project">&#10095;</button>
+    </div>
+
+    <!-- Slideshow Dots -->
+    <div class="carousel-dots" id="carousel-dots"></div>
+  </section>
+
+  <!-- Contact Section with Validation -->
+  <section id="contact" class="section reveal">
+    <h2 class="section-title">Contact <span>Me</span></h2>
+    <form action="https://api.web3forms.com/submit" method="POST" id="contact-form" class="contact-form glass-card" novalidate>
+      <input type="hidden" name="access_key" value="1aba220a-d6f0-4f9f-aa4d-b5d3da8a23d9" />
+
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" />
+        <small class="error-msg" id="name-error"></small>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" />
+        <small class="error-msg" id="email-error"></small>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your message here..."></textarea>
+        <small class="error-msg" id="message-error"></small>
+      </div>
+
+      <button type="submit" class="btn primary-btn full-width">Send Message</button>
+      <p id="form-status" class="form-status"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 Adrika Sarkar • Built with HTML, CSS & JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
